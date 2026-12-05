@@ -4,3 +4,6 @@
 */inputs/*
 **/__pycache__/*
 **/venv/*
+**/input.txt
+**/sample.txt
+**/a.out
